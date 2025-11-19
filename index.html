@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HuertaMaxi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="header">
+            
+            <p class="subtitle">Monitoreo en tiempo real</p>
+            <div class="status" id="status"> Conectando...</div>
+        </div>
+
+    
+        <div class="row">
+           
+            <div class="card temp-card">
+                <div class="icon">🌡️</div>
+                <h2>Temperatura</h2>
+                <div class="bar-container">
+                    <div class="bar" id="tempBar">
+                        <div class="bar-fill temp-fill" id="tempFill"></div>
+                    </div>
+                    <div class="scale">
+                        <span>50°C</span>
+                        <span>25°C</span>
+                        <span>0°C</span>
+                    </div>
+                </div>
+                <div class="value" id="temperatura">
+                    <span class="number">--</span>
+                    <span class="unit">°C</span>
+                </div>
+            </div>
+
+           
+            <div class="card humaire-card">
+                <div class="icon">💨</div>
+                <h2>Humedad Aire</h2>
+                <div class="bar-container">
+                    <div class="bar" id="humAireBar">
+                        <div class="bar-fill humaire-fill" id="humAireFill"></div>
+                    </div>
+                    <div class="scale">
+                        <span>100%</span>
+                        <span>50%</span>
+                        <span>0%</span>
+                    </div>
+                </div>
+                <div class="value" id="humedadAire">
+                    <span class="number">--</span>
+                    <span class="unit">%</span>
+                </div>
+            </div>
+
+          
+            <div class="card humsuelo-card">
+                <div class="icon">💧</div>
+                <h2>Humedad Suelo</h2>
+                <div class="bar-container">
+                    <div class="bar" id="humSueloBar">
+                        <div class="bar-fill humsuelo-fill" id="humSueloFill"></div>
+                    </div>
+                    <div class="scale">
+                        <span>100%</span>
+                        <span>50%</span>
+                        <span>0%</span>
+                    </div>
+                </div>
+                <div class="value" id="humedadSuelo">
+                    <span class="number">--</span>
+                    <span class="unit">%</span>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="footer">
+            <div class="info-item">
+                <span class="emoji">⏱️</span>
+                <span id="ultimaActualizacion">Esperando datos...</span>
+            </div>
+            <div class="info-item">
+                <span class="emoji">📡</span>
+                <span id="estadoSensores">Sensores: Inicializando...</span>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="java.js"></script>
+</body>
+</html>
